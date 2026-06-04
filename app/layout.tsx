@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import favicon from "./favicon.png";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -18,6 +19,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Jatin Attri | AI & Full Stack Developer",
+  icons: {
+    icon: [{ url: favicon.src, type: "image/png", sizes: "any" }],
+    shortcut: favicon.src,
+    apple: favicon.src,
+  },
   description:
     "Portfolio of Jatin Attri — Next.js, MERN stack, AI tooling, and production-ready web experiences. MCA student and UI/UX enthusiast.",
   keywords: [
