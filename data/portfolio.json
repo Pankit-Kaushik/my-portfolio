@@ -1,0 +1,117 @@
+{
+  "profile": {
+    "name": "Jatin Attri",
+    "role": "AI & Full Stack Developer | MCA Student | UI/UX Enthusiast",
+    "summary": "Specialized in Next.js and the MERN stack with 6 months of intensive internship experience at Code Scaler, building SEO-optimized, production-ready web applications and modern user experiences.",
+    "linkedin": "https://linkedin.com/in/jatinattri001",
+    "email": "mailto:jatinatri2004@gmail.com",
+    "careerGoal": "To leverage full-stack expertise and creative background to build a successful motivational e-commerce brand and grow as a tech entrepreneur.",
+    "availability": "Open to opportunities",
+    "techStack": ["Next.js", "React", "Node.js", "MongoDB", "TypeScript", "AI"]
+  },
+  "stats": [
+    { "label": "Projects", "value": "5+" },
+    { "label": "Internship", "value": "6 mo" },
+    { "label": "Tech Stack", "value": "15+" },
+    { "label": "Awards", "value": "3×" }
+  ],
+  "experience": [
+    {
+      "title": "Full Stack Developer Intern",
+      "company": "Code Scaler",
+      "period": "05/2025 – 12/2025",
+      "bullets": [
+        "Mastered modern web architecture patterns across the full development lifecycle",
+        "Built SEO-optimized UIs with responsive design and accessibility best practices",
+        "Delivered production-ready deployments with performance-focused optimizations"
+      ]
+    },
+    {
+      "title": "Official Team Member",
+      "company": "CRSU CodeVerse",
+      "period": "09/2025 – Present",
+      "bullets": [
+        "Contributing to university-led digital solutions and collaborative tech initiatives",
+        "Mentoring peers on development workflows, Git, and modern web tooling"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Oxford Public School Website",
+      "category": "Next.js/Frontend",
+      "tech": ["Next.js", "React", "Responsive Design", "SEO"],
+      "href": "https://www.oxfordpillukhera.in/",
+      "description": "Production school website with SEO-focused structure and responsive layouts.",
+      "highlight": null
+    },
+    {
+      "title": "AI-Integrated Code Editor",
+      "category": "AI & Tools",
+      "tech": ["AI", "Web Technologies"],
+      "highlight": "Awarded 2nd Prize",
+      "description": "Real-time intelligent coding assistant with live preview and AI-assisted workflows."
+    },
+    {
+      "title": "Wanderlust Final Year Project",
+      "category": "Full Stack",
+      "tech": ["HTML", "CSS", "JS", "Node.js", "Express.js", "MongoDB", "Google Maps API"],
+      "description": "Hotel booking platform with secure payments, maps integration, and admin panel."
+    },
+    {
+      "title": "Next.js Performance Project",
+      "category": "Next.js/Frontend",
+      "tech": ["Next.js", "SSR", "Routing", "Modern UI"],
+      "live": true,
+      "description": "Live project emphasizing server-side rendering, routing, and performance metrics."
+    },
+    {
+      "title": "First Next.js Frontend Project",
+      "category": "Next.js/Frontend",
+      "tech": ["Next.js", "React", "Tailwind CSS"],
+      "description": "Foundational Next.js app exploring App Router, components, and modern UI patterns."
+    }
+  ],
+  "skills": {
+    "Frontend": [
+      "Next.js (SSR, Routing)",
+      "React.js",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "JavaScript"
+    ],
+    "Backend & DB": [
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "MongoDB (Schema Design, Data Management)"
+    ],
+    "AI & Agentic Development": [
+      "Google AI Studio",
+      "Base44",
+      "ChatGPT-4o",
+      "GitHub Copilot (Agent Mode)",
+      "Cursor",
+      "Claude Code",
+      "Vercel v0"
+    ],
+    "Creative & Tools": [
+      "UI/UX Design (Canva)",
+      "Video Editing",
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Vercel"
+    ]
+  },
+  "achievements": [
+    "2× State-Level Winner — Documentary Film-Making",
+    "Runner-Up — State-Level Digital Logo Design"
+  ],
+  "certifications": [
+    "Microsoft Industry Insight (Noida office)",
+    "MY Bharat Budget Quest 2026 (Ministry of Youth Affairs & Sports)",
+    "Vande Mataram 150 Years Quiz"
+  ]
+}

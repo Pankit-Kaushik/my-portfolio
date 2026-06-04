@@ -1,0 +1,210 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+:root {
+  --particle-color: #8b5cf6;
+  --card-bg: rgba(255, 255, 255, 0.72);
+  --card-border: rgba(99, 102, 241, 0.12);
+  --card-hover: rgba(99, 102, 241, 0.08);
+  --page-bg: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99, 102, 241, 0.12), transparent),
+    linear-gradient(180deg, #f7f8fc 0%, #ffffff 100%);
+  --heading: #0f172a;
+  --body: #64748b;
+  --accent-1: #6366f1;
+  --accent-2: #38bdf8;
+  --accent-3: #8b5cf6;
+  --glow: rgba(99, 102, 241, 0.35);
+  --orb-1: rgba(99, 102, 241, 0.2);
+  --orb-2: rgba(56, 189, 248, 0.15);
+  --orb-3: rgba(139, 92, 246, 0.12);
+}
+
+.dark {
+  --particle-color: #38bdf8;
+  --card-bg: rgba(15, 22, 41, 0.65);
+  --card-border: rgba(99, 102, 241, 0.2);
+  --card-hover: rgba(99, 102, 241, 0.12);
+  --page-bg: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99, 102, 241, 0.25), transparent),
+    linear-gradient(180deg, #070b14 0%, #0f1629 50%, #030508 100%);
+  --heading: #f8fafc;
+  --body: #94a3b8;
+  --glow: rgba(56, 189, 248, 0.4);
+  --orb-1: rgba(99, 102, 241, 0.35);
+  --orb-2: rgba(56, 189, 248, 0.25);
+  --orb-3: rgba(139, 92, 246, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--page-bg);
+  background-attachment: fixed;
+  color: var(--body);
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.35);
+  color: var(--heading);
+}
+
+@layer utilities {
+  .glass-card {
+    @apply backdrop-blur-xl rounded-2xl border shadow-card transition-all duration-300 ease-out;
+    background: var(--card-bg);
+    border-color: var(--card-border);
+  }
+
+  .glass-card:hover {
+    border-color: rgba(99, 102, 241, 0.35);
+    box-shadow: 0 12px 40px -8px var(--glow);
+    background: color-mix(in srgb, var(--card-bg) 90%, var(--card-hover));
+  }
+
+  .text-heading {
+    color: var(--heading);
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #6366f1 0%, #38bdf8 50%, #8b5cf6 100%);
+  }
+
+  .gradient-text-light {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 50%, #7c3aed 100%);
+  }
+
+  .shimmer-text {
+    background: linear-gradient(
+      90deg,
+      var(--heading) 0%,
+      var(--accent-2) 25%,
+      var(--heading) 50%,
+      var(--accent-1) 75%,
+      var(--heading) 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 4s linear infinite;
+  }
+
+  .section-container {
+    @apply relative mx-auto max-w-6xl px-4 py-24 sm:px-6;
+  }
+
+  .section-divider {
+    @apply pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-indigo/30 to-transparent;
+  }
+
+  .running-border {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+  }
+
+  .running-border::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    z-index: 0;
+    background: conic-gradient(
+      from var(--angle),
+      #6366f1,
+      #38bdf8,
+      #8b5cf6,
+      #6366f1
+    );
+    border-radius: inherit;
+    animation: spin-border 4s linear infinite;
+    opacity: 0;
+    transition: opacity 0.3s ease-out;
+  }
+
+  .running-border:hover::before,
+  .running-border:focus-within::before {
+    opacity: 1;
+  }
+
+  .running-border > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .spotlight-card {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .spotlight-card::before {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, var(--glow) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    transform: translate(-50%, -50%);
+    left: var(--mouse-x, 50%);
+    top: var(--mouse-y, 50%);
+  }
+
+  .spotlight-card:hover::before {
+    opacity: 1;
+  }
+
+  .nav-pill {
+    @apply rounded-full border backdrop-blur-xl transition-all duration-300 ease-out;
+    border-color: var(--card-border);
+    background: color-mix(in srgb, var(--card-bg) 80%, transparent);
+    box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.15);
+  }
+
+  .badge-pulse {
+    @apply relative inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-medium;
+    border-color: rgba(45, 212, 191, 0.35);
+    background: rgba(45, 212, 191, 0.1);
+    color: #2dd4bf;
+  }
+
+  .badge-pulse::before {
+    content: "";
+    @apply h-2 w-2 rounded-full bg-brand-teal animate-pulse-soft;
+  }
+}
+
+@keyframes spin-border {
+  to {
+    --angle: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .running-border::before,
+  .shimmer-text {
+    animation: none;
+  }
+
+  .animate-float,
+  .animate-float-delayed,
+  .animate-marquee {
+    animation: none;
+  }
+}
