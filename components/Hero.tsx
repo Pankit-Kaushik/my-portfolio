@@ -7,14 +7,14 @@ import StatsStrip from "./StatsStrip";
 import TechMarquee from "./TechMarquee";
 import type { Profile, StatItem } from "@/lib/types";
 
-const HeroScene = dynamic(() => import("./HeroScene"), {
+const HeroProfile3D = dynamic(() => import("./HeroProfile3D"), {
   ssr: false,
   loading: () => (
     <div
-      className="flex h-72 w-full items-center justify-center rounded-3xl border border-brand-indigo/20 bg-brand-indigo/5 sm:h-80 lg:h-[28rem]"
+      className="tech-globe-hero-skeleton mx-auto flex aspect-square w-full max-w-[min(100%,320px)] items-center justify-center sm:max-w-[380px] lg:max-w-[440px]"
       aria-hidden
     >
-      <div className="h-24 w-24 animate-pulse rounded-full bg-accent-primary opacity-40 blur-2xl" />
+      <div className="tech-globe-spinner" />
     </div>
   ),
 });
@@ -40,11 +40,16 @@ export default function Hero({
   return (
     <section
       id="hero"
-      className="relative overflow-hidden px-4 pb-8 pt-28 sm:px-6"
+      className="relative overflow-x-hidden px-4 pb-8 pt-28 sm:px-6"
     >
       <div className="relative mx-auto max-w-6xl">
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
-          <motion.div variants={container} initial="hidden" animate="show">
+        <div className="grid gap-10 sm:gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
+          <motion.div
+            variants={container}
+            initial="hidden"
+            animate="show"
+            className="order-2 lg:order-1"
+          >
             {data.availability ? (
               <motion.div variants={item} className="mb-6">
                 <span className="badge-pulse">{data.availability}</span>
@@ -128,15 +133,16 @@ export default function Hero({
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, scale: 0.92, rotateY: -8 }}
-            animate={{ opacity: 1, scale: 1, rotateY: 0 }}
-            transition={{ duration: 1, ease, delay: 0.25 }}
-            className="relative"
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 1, ease, delay: 0.15 }}
+            className="relative order-1 flex justify-center overflow-visible lg:order-2 lg:justify-end"
           >
-            <div className="absolute -inset-4 rounded-3xl bg-accent-primary opacity-20 blur-3xl" aria-hidden />
-            <div className="relative rounded-3xl border border-brand-indigo/25 bg-brand-indigo/5 p-1 shadow-glow backdrop-blur-sm">
-              <HeroScene />
-            </div>
+            <div
+              className="absolute -inset-8 rounded-full bg-accent-primary opacity-15 blur-3xl"
+              aria-hidden
+            />
+            <HeroProfile3D />
           </motion.div>
         </div>
 
