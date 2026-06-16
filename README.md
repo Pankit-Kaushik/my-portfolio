@@ -1,4 +1,4 @@
-# Jatin Attri — Developer Portfolio
+# Pankit Kaushik — Developer Portfolio
 
 Hyper-modern Next.js portfolio with 3D backgrounds, Framer Motion animations, and dark/light theme support.
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import favicon from "./favicon.png";
+import orpicon from "./orpicon.png";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -18,25 +18,25 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Jatin Attri | AI & Full Stack Developer",
+  title: "Pankit Kaushik| AI & Full Stack Developer",
   icons: {
-    icon: [{ url: favicon.src, type: "image/png", sizes: "any" }],
-    shortcut: favicon.src,
-    apple: favicon.src,
+    icon: [{ url: orpicon.src, type: "image/png", sizes: "any" }],
+    shortcut: orpicon.src,
+    apple: orpicon.src,
   },
   description:
-    "Portfolio of Jatin Attri — Next.js, MERN stack, AI tooling, and production-ready web experiences. MCA student and UI/UX enthusiast.",
+    "Portfolio of Pankit Kaushik — Next.js, MERN stack, AI tooling, and production-ready web experiences. MCA student and UI/UX enthusiast.",
   keywords: [
-    "Jatin Attri",
+    "Pankit Kaushik",
     "Full Stack Developer",
     "Next.js",
     "MERN",
     "AI Developer",
     "Portfolio",
   ],
-  authors: [{ name: "Jatin Attri" }],
+  authors: [{ name: "Pankit Kaushik" }],
   openGraph: {
-    title: "Jatin Attri | AI & Full Stack Developer",
+    title: "Pankit Kaushik | AI & Full Stack Developer",
     description:
       "Professional developer portfolio showcasing projects, experience, and skills.",
     type: "website",
@@ -48,10 +48,10 @@ export const metadata: Metadata = {
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Jatin Attri",
+  name: "Pankit Kaushik",
   jobTitle: "AI & Full Stack Developer",
-  url: "https://linkedin.com/in/jatinattri001",
-  sameAs: ["https://linkedin.com/in/jatinattri001"],
+  url: "https://www.linkedin.com/in/pankitkaushik",
+  sameAs: ["https://www.linkedin.com/in/pankitkaushik"],
 };
 
 export default function RootLayout({

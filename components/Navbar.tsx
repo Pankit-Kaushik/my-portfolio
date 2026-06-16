@@ -59,12 +59,12 @@ export default function Navbar() {
         <Link
           href="#hero"
           className="group flex items-center gap-2 font-display text-lg font-bold text-heading"
-          aria-label="Jatin Attri home"
+          aria-label="Pankit Kaushik home"
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent-primary text-sm text-white shadow-glow-sm transition-transform duration-300 group-hover:scale-105">
-            JA
+            PK
           </span>
-          <span className="hidden sm:inline gradient-text">Jatin</span>
+          <span className="hidden sm:inline gradient-text">Pankit</span>
         </Link>
 
         <ul className="hidden items-center gap-1 md:flex">

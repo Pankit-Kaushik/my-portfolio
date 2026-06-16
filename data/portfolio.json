@@ -1,41 +1,42 @@
 {
   "profile": {
-    "name": "Jatin Attri",
+    "name": "Pankit Kaushik ",
     "role": "AI & Full Stack Developer | MCA Student | UI/UX Enthusiast",
     "summary": "Specialized in Next.js and the MERN stack with 6 months of intensive internship experience at Code Scaler, building SEO-optimized, production-ready web applications and modern user experiences.",
-    "linkedin": "https://www.linkedin.com/in/jatinattridev/",
-    "email": "mailto:jatinatri2004@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/pankitkaushik",
+    "email": "mailto:pankitkaushik2004@gmail.com",
     "careerGoal": "To leverage full-stack expertise and creative background to build a successful motivational e-commerce brand and grow as a tech entrepreneur.",
     "availability": "Open to opportunities",
     "techStack": ["Next.js", "React", "Node.js", "MongoDB", "TypeScript", "AI"]
   },
   "stats": [
     { "label": "Projects", "value": "5+" },
-    { "label": "Internship", "value": "6 mo" },
+    { "label": "Internship", "value": "10+ mo" },
     { "label": "Tech Stack", "value": "15+" },
     { "label": "Awards", "value": "3×" }
   ],
   "experience": [
     {
-      "title": "Full Stack Developer Intern",
-      "company": "Code Scaler",
-      "period": "05/2025 – 12/2025",
+      "title": "Full Stack Engineer",
+      "company": "CODTECH IT SOLUTIONS",
+      "period": "09/2025 – 11/2025",
       "bullets": [
         "Mastered modern web architecture patterns across the full development lifecycle",
-        "Built SEO-optimized UIs with responsive design and accessibility best practices",
+        "Assisted in developing and maintaining web applications using frontend and backend technologies",
         "Delivered production-ready deployments with performance-focused optimizations"
       ]
     },
     {
-      "title": "Official Team Member",
-      "company": "CRSU CodeVerse",
-      "period": "09/2025 – Present",
+      "title": "Frontend Web Developer",
+      "company": "CODEXINTERN",
+      "period": "08/2025 – Present",
       "bullets": [
         "Contributing to university-led digital solutions and collaborative tech initiatives",
-        "Mentoring peers on development workflows, Git, and modern web tooling"
+        "Mentoring peers on development workflows, Git, and modern web tooling",
+        "Working designing and developing responsive web interfaces, imorving user experience and gaining prectical exposure to modern frontend technologies"
       ]
     }
-  ],
+  ],  
   "projects": [
     {
       "title": "Oxford Public School Website",
@@ -59,11 +60,11 @@
       "description": "Hotel booking platform with secure payments, maps integration, and admin panel."
     },
     {
-      "title": "Next.js Performance Project",
-      "category": "Next.js/Frontend",
-      "tech": ["Next.js", "SSR", "Routing", "Modern UI"],
+      "title": "clone of multiple websites",
+      "category": "Frontend Development",
+      "tech": ["HTML", "CSS", "JavaScript", "Modern UI", "bootstrap"],
       "live": true,
-      "description": "Live project emphasizing server-side rendering, routing, and performance metrics."
+      "description": "Overcame responsive design challenges by utilizing CSS Grid to ensure the homepage banners display flawlessly on both mobile and desktop screens"
     },
     {
       "title": "First Next.js Frontend Project",
@@ -85,7 +86,8 @@
       "Node.js",
       "Express.js",
       "RESTful APIs",
-      "MongoDB (Schema Design, Data Management)"
+      "MongoDB (Schema Design, Data Management)",
+      "MySQL"
     ],
     "AI & Agentic Development": [
       "Google AI Studio",
@@ -102,15 +104,18 @@
       "Git",
       "GitHub",
       "VS Code",
-      "Vercel"
+      "BootStrap"
     ]
   },
   "achievements": [
+    "Achieved a 9.5 CGPA in my BCA final-year project.",
+    "Achieved an 8.9 CGPA in the first year of the Master of Computer Applications (MCA) program",
     "2× State-Level Winner — Documentary Film-Making",
     "Runner-Up — State-Level Digital Logo Design"
+    
   ],
   "certifications": [
-    "Microsoft Industry Insight (Noida office)",
+    "Full Stack Web development (Apna College) ",
     "MY Bharat Budget Quest 2026 (Ministry of Youth Affairs & Sports)",
     "Vande Mataram 150 Years Quiz"
   ]
