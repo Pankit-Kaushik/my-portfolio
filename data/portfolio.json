@@ -57,6 +57,7 @@
       "title": "Wanderlust Final Year Project",
       "category": "Full Stack",
       "tech": ["HTML", "CSS", "JS", "Node.js", "Express.js", "MongoDB", "Google Maps API"],
+      "href": "https://wanderlust-vhqr.onrender.com/listings",
       "description": "Hotel booking platform with secure payments, maps integration, and admin panel."
     },
     {
