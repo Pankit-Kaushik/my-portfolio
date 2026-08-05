@@ -39,11 +39,11 @@
   ],  
   "projects": [
     {
-      "title": "Oxford Public School Website",
-      "category": "Next.js/Frontend",
-      "tech": ["Next.js", "React", "Responsive Design", "SEO"],
-      "href": "https://www.oxfordpillukhera.in/",
-      "description": "Production school website with SEO-focused structure and responsive layouts.",
+      "title": "Faith ice-cream website",
+      "category": "Full Stack Development",
+      "tech": ["Node.js", "Express.js", "Responsive Design", "MongoDB"],
+      "href": "https://faith-icecream.onrender.com/",
+      "description": "Developed a full-stack e-commerce web application for an ice cream store with secure user authentication, product management, shopping cart, checkout, and order tracking. Implemented an admin dashboard to manage products, customer orders, inventory, and revenue. Built RESTful APIs using Express.js, integrated MongoDB Atlas for database management, and deployed the application on Render.",
       "highlight": null
     },
     {
